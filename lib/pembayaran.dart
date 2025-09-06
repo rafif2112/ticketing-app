@@ -149,10 +149,7 @@ class Pembayaran extends StatelessWidget {
                   children: [
                     ElevatedButton(
                       onPressed: () {
-                        Navigator.push(
-                          context,
-                          MaterialPageRoute(builder: (context) => PopupTunai()),
-                        );
+                        PopupTunai.show(context);
                       },
                       style: ElevatedButton.styleFrom(
                         backgroundColor: Colors.white,
@@ -187,12 +184,7 @@ class Pembayaran extends StatelessWidget {
                     SizedBox(height: 15),
                     ElevatedButton(
                       onPressed: () {
-                        Navigator.push(
-                          context,
-                          MaterialPageRoute(
-                            builder: (context) => PopupKredit(),
-                          ),
-                        );
+                        PopupKredit.show(context);
                       },
                       style: ElevatedButton.styleFrom(
                         backgroundColor: Colors.white,
@@ -231,10 +223,7 @@ class Pembayaran extends StatelessWidget {
                     SizedBox(height: 15),
                     ElevatedButton(
                       onPressed: () {
-                        Navigator.push(
-                          context,
-                          MaterialPageRoute(builder: (context) => PopupQris()),
-                        );
+                        PopupQris.show(context);
                       },
                       style: ElevatedButton.styleFrom(
                         backgroundColor: Colors.white,

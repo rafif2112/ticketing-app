@@ -32,6 +32,10 @@ class HomePage extends StatelessWidget {
         child: Padding(
           padding: const EdgeInsetsGeometry.all(20),
           child: ListView.builder(
+            physics: const AlwaysScrollableScrollPhysics(
+              parent: BouncingScrollPhysics(),
+            ),
+            scrollDirection: Axis.vertical,
             itemCount: tickets.length,
             itemBuilder: (BuildContext context, index) {
               final ticket = tickets[index];
